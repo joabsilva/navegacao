@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Histórias da Navegação · links</title>
+    <meta name="description" content="Viagens, descobrimentos e batalhas navais. A história do mar em mapas animados." />
+    <meta property="og:title" content="Histórias da Navegação" />
+    <meta property="og:description" content="Viagens, descobrimentos e batalhas navais. A história do mar em mapas animados." />
+    <meta property="og:image" content="https://joabsilva.github.io/navegacao/avatar.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="avatar.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      /* same look as the "Apoie" page (videos/_marca/apoie/pix.template.html) */
+      :root { --accent: #a22a2a; --paper: #e6dbb9; --ink: #231a13; --box: #382c24; --gold: #c9aa72; --hl: #f0c98a; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { min-height: 100vh; background: var(--paper); color: var(--ink); font-family: "EB Garamond", Garamond, serif; display: flex; justify-content: center; padding: 40px 16px 40px; }
+      /* the map stays still behind the page (a fixed layer, since iOS ignores background-attachment: fixed) */
+      body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(230,219,185,0.3), rgba(230,219,185,0.3)), url(fundo.jpg) center / cover no-repeat; }
+      main { width: 100%; max-width: 440px; text-align: center; }
+      .avatar { width: 116px; height: 116px; border-radius: 50%; border: 4px solid var(--paper); box-shadow: 0 0 0 2px var(--gold), 0 10px 24px rgba(40,24,8,0.3); display: block; margin: 0 auto; }
+      h1 { margin-top: 16px; font-size: min(30px, 7.6vw); font-weight: 700; letter-spacing: 0.02em; }
+      .bio { margin: 8px auto 0; max-width: 340px; font-size: 20px; line-height: 1.3; color: #3b3027; }
+      .social { margin-top: 16px; display: flex; justify-content: center; gap: 22px; }
+      .social a { color: var(--ink); display: block; }
+      .social svg { width: 30px; height: 30px; display: block; }
+      .links { margin-top: 26px; display: flex; flex-direction: column; gap: 14px; }
+      .btn { position: relative; display: flex; align-items: center; min-height: 64px; padding: 10px 56px; background: var(--box); color: #f4ecd9; border-left: 5px solid var(--accent); border-radius: 4px; box-shadow: 0 8px 20px rgba(40,24,8,0.25); text-decoration: none; transition: transform .12s ease; }
+      .btn:active { transform: translateY(1px); }
+      @media (hover: hover) { .btn:hover { transform: translateY(-2px); } }
+      .btn .ic { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; color: var(--hl); }
+      .btn .ic svg { width: 100%; height: 100%; display: block; }
+      .btn .t { flex: 1; }
+      .btn .n { display: block; font-size: 22px; font-weight: 600; line-height: 1.15; }
+      .btn .s { display: block; margin-top: 2px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+      .btn.main { background: var(--hl); color: var(--ink); }
+      .btn.main .ic { color: var(--accent); }
+      .btn.main .s { color: #6b4a22; }
+      .foot { margin-top: 34px; font-size: 16px; font-weight: 600; color: rgba(36,27,20,0.7); }
+    </style>
+    <!-- cookie-free visit and click counter: https://historiasnavegacao.goatcounter.com -->
+    <script data-goatcounter="https://historiasnavegacao.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  </head>
+  <body>
+    <main>
+      <img class="avatar" src="avatar.jpg" width="116" height="116" alt="Histórias da Navegação" />
+      <h1>@historias.da.navegacao</h1>
+      <p class="bio">⚓ Viagens, descobrimentos e batalhas navais. 🗺️ A história do mar em mapas animados.</p>
+      <nav class="social" aria-label="Redes sociais">
+        <a data-goatcounter-click="icone-instagram" href="https://www.instagram.com/historias.da.navegacao" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" /></svg></a>
+        <a data-goatcounter-click="icone-tiktok" href="https://www.tiktok.com/@historias.da.navegacao" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" /></svg></a>
+        <a data-goatcounter-click="icone-youtube" href="https://www.youtube.com/channel/UCQf8WwRysDO2_DDpW5od9vA" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" /></svg></a>
+      </nav>
+      <div class="links">
+        <a class="btn main" data-goatcounter-click="botao-apoie" href="https://joabsilva.github.io/apoie">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2" /><path d="M12 7.2V21M8 11h8M4.5 14.5c.6 3.6 3.7 6.5 7.5 6.5s6.9-2.9 7.5-6.5M3 15.5l1.5-1 1.5 1M18 15.5l1.5-1 1.5 1" /></svg></span>
+          <span class="t"><span class="n">Nos apoie</span><span class="s">Pix · cartão · cripto</span></span>
+        </a>
+        <a class="btn" data-goatcounter-click="botao-instagram" href="https://www.instagram.com/historias.da.navegacao">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" /></svg></span>
+          <span class="t"><span class="n">Instagram</span><span class="s">Reels e carrosséis</span></span>
+        </a>
+        <a class="btn" data-goatcounter-click="botao-tiktok" href="https://www.tiktok.com/@historias.da.navegacao">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" /></svg></span>
+          <span class="t"><span class="n">TikTok</span><span class="s">Mapas animados</span></span>
+        </a>
+        <a class="btn" data-goatcounter-click="botao-youtube" href="https://www.youtube.com/channel/UCQf8WwRysDO2_DDpW5od9vA">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" /></svg></span>
+          <span class="t"><span class="n">YouTube</span><span class="s">Shorts</span></span>
+        </a>
+      </div>
+      <div class="foot">@historias.da.navegacao</div>
+    </main>
+  </body>
+</html>
